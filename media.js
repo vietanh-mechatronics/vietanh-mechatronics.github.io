@@ -4,7 +4,7 @@
 // Video example: { type: "video", src: "media/rollout.mp4", poster: "media/rollout.jpg", caption: "ACT rollout." }
 // YouTube example: { type: "youtube", src: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID", caption: "Robot demo." }
 window.PORTFOLIO_MEDIA = {
-  portrait: { src: "", alt: "Portrait of Viet Anh Nguyen" },
+  portrait: { src: "media/portrait.jpg", alt: "Portrait of Viet Anh Nguyen" },
   ecotel: [],
   simreal: [
     { type: "video", src: "media/icra-rollout-top.mp4", poster: "media/icra-rollout-top.jpg", caption: "Rollout result · SO101 pick-and-place, successful episode (pick 3/3, place 3/3). Top camera." },

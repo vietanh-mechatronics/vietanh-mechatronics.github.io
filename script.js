@@ -54,4 +54,14 @@
     const items = config[key].map(buildMedia).filter(Boolean);
     if (items.length) container.replaceChildren(...items);
   });
+  const box = document.createElement("div"); box.className = "lightbox"; box.hidden = true;
+  box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "Enlarged image");
+  const big = document.createElement("img"); box.append(big); document.body.append(box);
+  const close = () => { box.hidden = true; };
+  box.addEventListener("click", close);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  document.querySelectorAll(".award-media").forEach(grid => grid.addEventListener("click", e => {
+    const img = e.target.closest("img"); if (!img) return;
+    big.src = img.src; big.alt = img.alt; box.hidden = false;
+  }));
 })();

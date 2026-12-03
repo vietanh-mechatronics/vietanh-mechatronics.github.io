@@ -33,3 +33,12 @@ html{scroll-padding-top:80px}
 .media-grid.vertical .media-item video{aspect-ratio:9/16;object-fit:cover;background:#111;border-radius:6px;box-shadow:var(--shadow)}
 @media(max-width:900px){.showcase{margin-inline:-24px;padding-inline:24px}.media-grid.vertical{grid-template-columns:repeat(2,minmax(0,1fr))}.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.showcase{margin-inline:-18px;padding-inline:18px}.task-grid{grid-template-columns:1fr}.hero::before{display:none}}
+
+/* Awards images */
+.award-media{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
+.award-media .media-item img{aspect-ratio:4/3;object-fit:cover;cursor:zoom-in;transition:transform .2s,box-shadow .2s}
+.award-media .media-item img:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.lightbox{position:fixed;inset:0;z-index:20;background:rgba(20,26,23,.88);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:min(1200px,100%);max-height:100%;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+@media(max-width:600px){.award-media{grid-template-columns:1fr}}

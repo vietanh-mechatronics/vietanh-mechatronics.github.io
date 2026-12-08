@@ -36,7 +36,7 @@ html{scroll-padding-top:80px}
 
 /* Awards images */
 .award-media{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
-.award-media .media-item img{aspect-ratio:4/3;object-fit:cover;cursor:zoom-in;transition:transform .2s,box-shadow .2s}
+.award-media .media-item img{aspect-ratio:auto;height:auto;object-fit:contain;cursor:zoom-in;transition:transform .2s,box-shadow .2s}
 .award-media .media-item img:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
 .lightbox{position:fixed;inset:0;z-index:20;background:rgba(20,26,23,.88);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .lightbox[hidden]{display:none}

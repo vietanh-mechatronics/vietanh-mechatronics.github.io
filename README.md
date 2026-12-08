@@ -9,7 +9,7 @@ English-language academic website for GitHub Pages, based on `scholarship_cv.tex
 - `media.js`: profile photo, project images, and videos.
 - `script.js`: renders configured media. Text and prepared media slots also work without JavaScript.
 
-The accepted MEAFD paper and ICRA submission retain the distinct titles/statuses in the current CV. No paper URL or complete coauthor list has been invented.
+The accepted MEAFD paper retains its public details. The submitted manuscript uses a generic title and status; its description and media are withheld. The public CV describes related research skills without identifying the submitted manuscript. Withheld files are stored outside this publishing directory in `../withheld-assets/`; do not publish that directory. No paper URL or complete coauthor list has been invented.
 
 ## Add images and videos
 
@@ -22,7 +22,7 @@ portrait: { src: "media/portrait.jpg", alt: "Portrait of Viet Anh Nguyen" },
 Populate a project's array with images and local videos:
 
 ```js
-simreal: [
+recovery: [
   { type: "image", src: "media/so101-setup.jpg", alt: "SO101 manipulator and cameras in the lab", caption: "Real-world experimental setup." },
   { type: "video", src: "media/so101-rollout.mp4", poster: "media/so101-poster.jpg", caption: "ACT pick-and-place rollout." }
 ],
@@ -36,7 +36,7 @@ magicwave: [
 ],
 ```
 
-Replace `YOUR_VIDEO_ID` with the real 11-character ID. Groups: `ecotel`, `simreal`, `recovery`, `magicwave`, `publication`. Add any number of items; the grid wraps automatically. Empty arrays show the prepared slots; `publication` stays hidden until populated. To hide unused slots, remove the corresponding `data-media` div from `index.html`.
+Replace `YOUR_VIDEO_ID` with the real 11-character ID. Groups: `ecotel`, `recovery`, `magicwave`, `publication`. Add any number of items; the grid wraps automatically. Empty arrays show the prepared slots; `publication` stays hidden until populated. To hide unused slots, remove the corresponding `data-media` div from `index.html`.
 
 Use compressed H.264 MP4 videos for broad compatibility, or YouTube for longer videos. Playback is visitor-controlled. Commit media files together with `media.js`.
 

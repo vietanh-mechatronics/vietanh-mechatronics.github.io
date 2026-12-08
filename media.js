@@ -8,10 +8,6 @@ window.PORTFOLIO_MEDIA = {
   ecotel: [
     { type: "video", src: "media/ecotel-parking.mp4", poster: "media/ecotel-parking.jpg", caption: "Computer vision at Ecotel · vehicle detection and counting for a parking lot, with available spaces tracked." }
   ],
-  simreal: [
-    { type: "video", src: "media/icra-rollout-top.mp4", poster: "media/icra-rollout-top.jpg", caption: "Rollout result · SO101 pick-and-place, successful episode (pick 3/3, place 3/3). Top camera." },
-    { type: "video", src: "media/icra-rollout-front.mp4", poster: "media/icra-rollout-front.jpg", caption: "Same rollout · front camera." }
-  ],
   recovery: [
     { type: "video", src: "media/recovery-stack-top.mp4", poster: "media/recovery-stack-top.jpg", caption: "Rollout for the failure-aware correction study · stacking the blue, white and green blocks. Top camera." },
     { type: "video", src: "media/recovery-stack-left.mp4", poster: "media/recovery-stack-left.jpg", caption: "Same rollout · left camera." }

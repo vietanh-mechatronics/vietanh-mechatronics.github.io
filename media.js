@@ -30,5 +30,8 @@ window.PORTFOLIO_MEDIA = {
     { type: "image", src: "media/award-2026-cover.jpg", alt: "Third Prize folder, Student Scientific Research Conference 2025–2026, Mechatronics Engineering, Hanoi University of Science and Technology", caption: "Award folder · 2025–2026, Mechatronics Engineering." },
     { type: "image", src: "media/award-2026-certificate.jpg", alt: "Certificate of Third Prize, University Student Scientific Research Award 2025–2026, Hanoi University of Science and Technology", caption: "Certificate · 2025–2026." }
   ],
-  publication: []
+  publication: [
+    { type: "video", src: "media/so101-pick-sim.mp4", poster: "media/so101-pick-sim.jpg", caption: "Simulation · SO101 in MuJoCo" },
+    { type: "video", src: "media/so101-pick-real.mp4", poster: "media/so101-pick-real.jpg", caption: "Real world · Physical SO101" }
+  ]
 };

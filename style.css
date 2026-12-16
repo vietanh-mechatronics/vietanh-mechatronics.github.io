@@ -42,3 +42,9 @@ html{scroll-padding-top:80px}
 .lightbox[hidden]{display:none}
 .lightbox img{max-width:min(1200px,100%);max-height:100%;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 @media(max-width:600px){.award-media{grid-template-columns:1fr}}
+
+#meafd-2026 h4{margin:20px 0 4px;font-size:15px}
+#meafd-2026 .media-grid{margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+#meafd-2026 video{aspect-ratio:4/3;border-radius:6px}
+#meafd-2026 figcaption{font-size:13px;font-weight:600;color:var(--accent)}
+@media(max-width:900px){#meafd-2026{scroll-margin-top:90px}}

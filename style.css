@@ -44,7 +44,4 @@ html{scroll-padding-top:80px}
 @media(max-width:600px){.award-media{grid-template-columns:1fr}}
 
 #so101-pick h4{margin:0 0 6px;font-size:15px}
-#so101-pick .media-grid{margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
-#so101-pick video{aspect-ratio:4/3;border-radius:6px}
-#so101-pick figcaption{font-size:13px;font-weight:600;color:var(--accent)}
 @media(max-width:900px){#so101-pick{scroll-margin-top:90px}}
